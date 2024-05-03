@@ -9,7 +9,7 @@ Die Ursprüngliche Idee zu diesem Projekt stammt aus dem Informatikunterricht. S
 
 Am Anfang standen einige Ideen im Raum, ua. eine analoge Uhr oder ein digitaler Medikamentenschrank. Nach einigen Überlegungen entschieden wir uns für einen Zauberwürfellöser, was sich rückblickend als nicht optimal herausstellen sollte. Ein Anhaltspunkt war dabei der [MindCubp3r](https://www.mindcuber.com/mindcub3r/mindcub3r.html), welcher uns bei der Zielsetzung geholfen hat. 
 
-<div style="text-align:center">
+<div align="center">
 
 ![MindCub3r](https://www.mindcuber.com/mindcub3r/mindcub3r-ed.png)
 
@@ -40,6 +40,8 @@ So unmittelbar vor der Deadline mussten wir uns etwas verhältnismäßig Einfach
 
 Als Erstes wurde der Teil der Maschine gebaut, der den Zauberwürfel dreht.
 Dieser wurde drei Mal gebaut da der erst zu instabil war, die zweite Version ist einfach auseinander gefallen aber die dritte Version hat dann funktioniert.
+
+![IMG_0475](https://github.com/RedLion8399/EV3_rubiks_cube-solver/assets/146088103/789f27e8-4d9d-47ea-a6e9-36062e386edd)
 
 Als Nächstes wurde der Arm zum Einscannen mit dem Farbsensor gebaut.
 Als dann auffiel dass dieser das Drehen des Zauberwürfels verhindert, wurde dieser entfernt.
