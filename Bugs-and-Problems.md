@@ -13,14 +13,14 @@ Diese Auswahl kleinerer Ärgernisse erschwert die Programmierung enorm, jedoch t
 # Limitierte Stapelzahl
 Nach dem fertigstellen der [BottomCorners Function](https://github.com/RedLion8399/EV3_rubiks_cube-solver/tree/5092957f829d1193417a6834c2a131e95fb85eda) wollten wir den Code testweise auf dem EV3 Stein ausführen. Jedoch bekamen wir die Meldung, dass Scratch nur eine begrenze Anzahl an Stapeln zulässt. Diese hatten wir mit 32 Stapeln überschritten. Wir überlegten, wo wir Stapel reduzieren konnten, doch dadurch, dass wir noch eine Menge an Funktionen benötigen würden und das Programm so groß war, dass wir merkten, dass es schon jetzt nicht möglich war, Funktionen zu löschen, entschieden wir uns die Programmierung zu verkleinern und uns ein [kleineres Ziel](./Historie.md#erste-simplifizierung---nur-die-erste-ebene) zu setzen.
 
-<Platzhalter>
+![Stack_error](https://github.com/RedLion8399/EV3_rubiks_cube-solver/assets/146088103/b49a7cdb-c2a7-40fc-b47f-2fe30ff3d818)
 
 
 # Kompilier-Fehler
 Nach vielen gemeisterten Hürden und gelösten Problemen hatten wir endlich ein passables Programm erarbeitet. Als wir dieses auf dem Lego-MindStorms abspielen wollten, kam aber die Meldung, dass dieses Programm nicht kompiliert werden könnte. Erst dachten wir, es wäre zu groß, da trotz Vereinfachung das Programm noch über 1000 Blöcke beinhaltete. Nach einigen unglücklichen Versuchen mit leistungsstärkeren Computern wussten wir nicht mehr weiter. Alledings scheint die vermeintlcihe Lösung des Problems noch korrioser. Beheben konten wir das Problem, indem wir [alle Blöcke des Programms löschten und wiederherstellten](https://github.com/RedLion8399/EV3_rubiks_cube-solver/tree/20a4a9c4fce1dc910ac77dabb660d155d275b5ba). Danach schien dieses Problem gelöst und die Meldung tauchte nicht wieder auf.  
 Was uns ebenfalls auffiel war, dass dieses Problem schenbar nitgenswo im Internet oder der Programmhilfe dokumentiert zu sein scheint. 
 
-<Platzhalter>
+![Compilation_error](https://github.com/RedLion8399/EV3_rubiks_cube-solver/assets/146088103/060067c7-c412-4286-bad7-ddf20010f257)
 
 
 # Renderprobleme / Grafikfehler
