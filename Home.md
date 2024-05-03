@@ -1,6 +1,6 @@
-<picture align="center">
+<picture style="text-align:center">
 	<source media="(prefers-color-scheme: dark)" srcset="https://github.com/RedLion8399/EV3_rubiks_cube-solver/assets/146088103/ba4fb0c7-c707-4510-b7da-81fa016a85c9">
-	<img align="left" alt="Document Header" src="https://github.com/RedLion8399/EV3_rubiks_cube-solver/assets/146088103/16855335-d892-4e24-ac0e-f785f8cc49b8">
+	<img alt="Document Header" src="https://github.com/RedLion8399/EV3_rubiks_cube-solver/assets/146088103/16855335-d892-4e24-ac0e-f785f8cc49b8">
 </picture>
 
 
