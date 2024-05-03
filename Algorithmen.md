@@ -22,7 +22,20 @@ Dieser wohl bekannteste Algorythmus ist insbesondere für anfänger geeignet und
 Dieser Algorithmus ist sehr einfach in der Anwendung, benötigt zum Lösen jedoch ca. 90 Züge.
 
 
-# IDA* Algorithmus
+# Iterative Deeping A*[^3]
+Neben jenen Algorithmen, die für Menschen verständlich sind, existieren auch solche, die ausschließlich komplexe Computerprogramme lösen könne. Der Iterative Deeping A* (kurz IDA*) gehört ebenfalls dazu. Er basiert auf einem Spielbaum, der theoretisch alle möglichen Kombinationen beinhaltet.  Dieser Spielbaum wird dabei nach einem Schema abgesucht, das eine Kombination eines Tiefensuchalgorithmus und Heuristiken verwendet. Er basiert auf Prinzipien der Grafentheorie, verwendet somit Knoten und Kanten, denen jewails Kosten zugewiesen sind.
+Zudem arbeitet er iterativ, entdeckt also nicht den gesamten Graph mit einem Mal, sondern beginnt  regelmäßig beim Startknoten und arbeitet sich langsam durch den gesamten Graphen.
+
+<div style="text-align:center">
+
+![Spielbaum eines IDA* Algorithmus](https://miro.medium.com/v2/resize:fit:828/format:webp/1*19jE27C67QpNEi-aATQUCQ.png)
+
+</div>
+
+ Der Algorithmus geht immer von einem Startknoten aus, von welchem aus er die andern knoten erkundet. Dabei sind jedem Knoten zwei Werte zugewiesen. Die tatsächlichen Kosten `g(n)` beschreiben dabei den bisherigen Aufwand, die heuristischen Kosten `h(n)` den prognostizierten Aufwand zum Zielknoten. Die Summer der beiden Werte `f(n)` dient als Anhaltspunkt, ob ein neuer Knoten besucht wird, oder nicht. Dazu wird ein Schwellenwert festgelegt, der bei jeder Iteration erhöht wird. Ein oten kann nur dann besucht werden, wenn sein `F-Score` kleiner ist, als der Schwellenwert.  
+ Sind die Scores aller Knoten zu groß beginnt eine neue Iteration.
+
+ So wird bei jeder Iteration der Knoten neu entdeckt, der die größte Wahrscheinlichkeit hat, zum Ziel zu führen.
 
 
 
@@ -30,3 +43,4 @@ Dieser Algorithmus ist sehr einfach in der Anwendung, benötigt zum Lösen jedoc
 <!-- References -->
 [^1]:https://wolfgang-kuhn.com/Rubiks_Cube.pdf
 [^2]:http://www.klautke.de/files/download/Loesungsbuch_Zauberwuerfel.pdf
+[^3]:https://towardsdatascience.com/rubiks-cube-solver-96fa6c56fbe4
