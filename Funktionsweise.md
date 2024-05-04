@@ -15,15 +15,15 @@ classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
 classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
 
 A(Start):::yellow
-SC[/<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/ScanCube'>ScanCube*</a>/]:::pink
-R[<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/Reset_Function'>Reset</a>]:::pink
-WCT[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/whitecrosstiny'>WhiteCrossTiny*</a>\]:::pink
-WCL[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/whitecrosslarge'>WhiteCrossLarge*</a>\]:::pink
-TC[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/TopCorner'>TopCorner*</a>\]:::pink
-ME[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/MidEdges'>MidEdges*</a>\]:::pink
-YCT[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/YellowCrossTiny'>YellowCrossTiny*</a>\]:::pink
-YCL[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/YellowCrossLarge'>YellowCrossLarge*</a>\]:::pink
-BC[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/BottomCorners'>BottomCorners*</a>\]:::pink
+SC[/<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#ScanCube'>ScanCube*</a>/]:::pink
+R[<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#Reset_Function'>Reset</a>]:::pink
+WCT[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#whitecrosstiny'>WhiteCrossTiny*</a>\]:::pink
+WCL[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#whitecrosslarge'>WhiteCrossLarge*</a>\]:::pink
+TC[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#TopCorner'>TopCorner*</a>\]:::pink
+ME[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#MidEdges'>MidEdges*</a>\]:::pink
+YCT[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#YellowCrossTiny'>YellowCrossTiny*</a>\]:::pink
+YCL[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#YellowCrossLarge'>YellowCrossLarge*</a>\]:::pink
+BC[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#BottomCorners'>BottomCorners*</a>\]:::pink
 F(Finished):::yellow
 A-->R-->SC-->WCT-->WCL-->TC-->ME-->YCT-->YCL-->BC-->F
 ````
@@ -41,8 +41,8 @@ classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
 classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
 
 S(Start):::yellow
-R[<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/Reset_Function'>Reset</a>]:::pink
-RD[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/Randomize_Function'>Randomize*</a>\]:::pink
+R[<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#Reset_Function'>Reset</a>]:::pink
+RD[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#Randomize_Function'>Randomize*</a>\]:::pink
 F(Finished):::yellow
 
 S-->R-->RD-->F
@@ -167,11 +167,11 @@ classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
 
 S(Start):::yellow
 F(Finished):::yellow
-RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/rotatebottom'>RotateBottom {times} {prim}</a>"\]:::pink
-TC-1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/tipcube'>TipCube {1}</a>"\]:::pink
-TC-3[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/tipcube'>TipCube {3}</a>"\]:::pink
-RC-1F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/rotatecube'>RotateCube {1} {False}</a>"\]:::pink
-RC-1T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/rotatecube'>RotateCube {1} {True}</a>"\]:::pink
+RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {times} {prim}</a>"\]:::pink
+TC-1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#tipcube'>TipCube {1}</a>"\]:::pink
+TC-3[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#tipcube'>TipCube {3}</a>"\]:::pink
+RC-1F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatecube'>RotateCube {1} {False}</a>"\]:::pink
+RC-1T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatecube'>RotateCube {1} {True}</a>"\]:::pink
 
 S-->RC-1T-->TC-1-->RB-->TC-3-->RC-1F-->F
 ```
@@ -194,11 +194,11 @@ classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
 
 S(Start):::yellow
 F(Finished):::yellow
-RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/rotatebottom'>RotateBottom {times} {prim}</a>"\]:::pink
-TC-1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/tipcube'>TipCube {1}</a>"\]:::pink
-TC-3[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/tipcube'>TipCube {3}</a>"\]:::pink
-RC-1F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/rotatecube'>RotateCube {1} {False}</a>"\]:::pink
-RC-1T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/rotatecube'>RotateCube {1} {True}</a>"\]:::pink
+RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {times} {prim}</a>"\]:::pink
+TC-1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#tipcube'>TipCube {1}</a>"\]:::pink
+TC-3[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#tipcube'>TipCube {3}</a>"\]:::pink
+RC-1F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatecube'>RotateCube {1} {False}</a>"\]:::pink
+RC-1T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatecube'>RotateCube {1} {True}</a>"\]:::pink
 
 S-->RC-1F-->TC-1-->RB-->TC-3-->RC-1T-->F
 ```
@@ -221,9 +221,9 @@ classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
 
 S(Start):::yellow
 F(Finished):::yellow
-RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/rotatebottom'>RotateBottom {times} {prim}</a>"\]:::pink
-TC[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/tipcube'>TipCube {2}</a>"\]:::pink
-TC-2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/tipcube'>TipCube {2}</a>"\]:::pink
+RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {times} {prim}</a>"\]:::pink
+TC[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#tipcube'>TipCube {2}</a>"\]:::pink
+TC-2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#tipcube'>TipCube {2}</a>"\]:::pink
 
 S-->TC-->RB-->TC-2-->F
 ```
@@ -246,9 +246,9 @@ classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
 
 S(Start):::yellow
 F(Finished):::yellow
-RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/rotatebottom'>RotateBottom {times} {prim}</a>"\]:::pink
-TC-1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/tipcube'>TipCube {1}</a>"\]:::pink
-TC-3[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise/tipcube'>TipCube {3}</a>"\]:::pink
+RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {times} {prim}</a>"\]:::pink
+TC-1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#tipcube'>TipCube {1}</a>"\]:::pink
+TC-3[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#tipcube'>TipCube {3}</a>"\]:::pink
 
 S-->TC-1-->RB-->TC-3-->F
 ```
