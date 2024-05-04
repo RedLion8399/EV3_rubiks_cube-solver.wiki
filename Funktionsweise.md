@@ -255,6 +255,235 @@ S-->TC-1-->RB-->TC-3-->F
 
 
 # Basisalgorithmen
+Basisalgorithmen sin diejenigen, die Menschen auswendig lernen, wenn sie einen Zauberwürfel lösen möchten. Sie dienen dazu, bestimte Quardrate am Würfel an eine bestimmte Position zu bringen.
+
+
+## swap-OppositeTopEdges
+Dieser Algorithmus wird verwendet, um die gegenüberligenden oberen Kanten einer Seite zu vertauschen, um ein weißes Kreuz zu erhalten.
+
+```mermaid
+flowchart TB
+
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+S(Start):::yellow
+F(Finished):::yellow
+RB[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {2} {False}*</a>"\]:::pink
+RR-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {2} {True}*</a>"\]:::pink
+RR-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {2} {False}*</a>"\]:::pink
+RL-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateleft'>RotateLeft {2} {True}*</a>"\]:::pink
+RL-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateleft'>RotateLeft {2} {False}*</a>"\]:::pink
+
+S-->RR-F-->RL-T-->RB-->RL-F-->RR-T-->F
+```
+
+
+## swap-AdjacentTopEdges
+Dieser Algorithmus wird verwendet, um die nebeneinanderliegenden oberen Kanten einer Seite zu vertauschen, um ein weißes Kreuz zu erhalten.
+
+```mermaid
+flowchart TB
+
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+S(Start):::yellow
+F(Finished):::yellow
+RF[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatefront'>RotateFront {2} {True}*</a>"\]:::pink
+RR-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {2} {True}*</a>"\]:::pink
+RR-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {2} {False}*</a>"\]:::pink
+RB-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {1} {True}*</a>"\]:::pink
+RB-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {1} {False}*</a>"\]:::pink
+
+S-->RR-F-->RB-F-->RF-->RB-T-->RR-T-->F
+```
+
+
+## swap-oppositeCorners
+Dieser Algorithmus wird verwendet, um um zwei Ecken zu vertauschen, die übereinander stehen oder um eine Ecke in sich selbst zu drehen.
+
+```mermaid
+flowchart TB
+
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+S(Start):::yellow
+F(Finished):::yellow
+RR-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {True}*</a>"\]:::pink
+RR-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {True}*</a>"\]:::pink
+RB-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {1} {False}*</a>"\]:::pink
+RB-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatebottom'>RotateBottom {1} {False}*</a>"\]:::pink
+
+S-->RR-F-->RB-F-->RR-T-->RB-T-->F
+```
+
+
+## swap-MidEdgesRight
+Dieser Algorithmus wird verwendet, um eine die untere Kante nach rechts zu verschieben, um die mittlere Ebene zu vervollständigen.
+
+```mermaid
+flowchart TB
+
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+S(Start):::yellow
+F(Finished):::yellow
+RT-T1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-T2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-F1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {False}*</a>"\]:::pink
+RT-F2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {False}*</a>"\]:::pink
+RR-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {True}*</a>"\]:::pink
+RR-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {False}*</a>"\]:::pink
+RF-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatefront'>RotateFront {1} {True}*</a>"\]:::pink
+RF-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatefront'>RotateFront {1} {False}*</a>"\]:::pink
+
+S-->RT-T1-->RR-T-->RT-F1-->RR-F-->RT-F2-->RF-F-->RT-T2-->RF-T-->F
+```
+
+
+## swap-MidEdgesLeft
+Dieser Algorithmus wird verwendet, um eine die untere Kante nach links zu verschieben, um die mittlere Ebene zu vervollständigen.
+
+```mermaid
+flowchart TB
+
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+S(Start):::yellow
+F(Finished):::yellow
+RT-T1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-T2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-F1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {False}*</a>"\]:::pink
+RT-F2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {False}*</a>"\]:::pink
+RL-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateleft'>RotateLeft {1} {True}*</a>"\]:::pink
+RL-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateleft'>RotateLeft {1} {False}*</a>"\]:::pink
+RF-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatefront'>RotateFront {1} {True}*</a>"\]:::pink
+RF-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatefront'>RotateFront {1} {False}*</a>"\]:::pink
+
+S-->RT-F1-->RL-F-->RT-T1-->RL-T-->RT-T2-->RF-T-->RT-F2-->RF-F-->F
+```
+
+
+## swap-BottomYellowEdges
+Parameter   | Datentyp  | Funktion
+---         | ---       | ---
+times       | intiger   | gibt die Anzahl an Umdrehungen an
+
+Dieser Algorithmus wird verwendet, um gegenüberliegende Kanten der Unterseite zu tauschen, um das gelbe Kreuz zu erhalten.
+
+```mermaid
+flowchart TB
+
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+S(Start):::yellow
+F(Finished):::yellow
+T{Anzahl <br> Wiederhohlungen <br> < times}:::orrange
+RR-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {True}*</a>"\]:::pink
+RR-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {False}*</a>"\]:::pink
+RT-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {False}*</a>"\]:::pink
+RF-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatefront'>RotateFront {1} {True}*</a>"\]:::pink
+RF-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatefront'>RotateFront {1} {False}*</a>"\]:::pink
+
+S-->RR-F-->RT-F-->RF-F-->RT-T-->RF-T-->RR-T-->T
+T--True-->S
+T--False-->F
+```
+
+
+## swap-AdjacentBottomEdges
+Dieser Algorithmus wird verwendet, um nebeneinanderliegende Kanten der Unterseite zu tauschen, um das gelbe Kreuz zu erhalten.
+
+```mermaid
+flowchart TB
+
+S(Start):::yellow
+F(Finished):::yellow
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+RR-T1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {True}*</a>"\]:::pink
+RR-T2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {True}*</a>"\]:::pink
+RR-F1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {False}*</a>"\]:::pink
+RR-F2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {False}*</a>"\]:::pink
+RT-T1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-T2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-T3[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {2} {True}*</a>"\]:::pink
+RT-T4[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+
+S-->RR-T1-->RT-T1-->RR-F1-->RT-T2-->RR-T2-->RT-T3-->RR-F2-->RT-T4-->F
+```
+
+
+
+## swap-oppositeBottomEdges
+Dieser Algorithmus wird verwendet, um gegenüberliegende Kanten der Unterseite zu tauschen, um das gelbe Kreuz zu erhalten.
+
+```mermaid
+flowchart TB
+
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+S(Start):::yellow
+F(Finished):::yellow
+SATE-1[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#swap-adjacenttopedges'>swap-AdjacentBottomEdges*</a>\]:::pink
+SATE-2[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#swap-adjacenttopedges'>swap-AdjacentBottomEdges*</a>\]:::pink
+SATE-3[\<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#swap-adjacenttopedges'>swap-AdjacentBottomEdges*</a>\]:::pink
+RC-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatecube'>RotateCube {1} {True}</a>"\]:::pink
+RC-F1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatecube'>RotateCube {1} {False}</a>"\]:::pink
+RC-F2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatecube'>RotateCube {1} {False}</a>"\]:::pink
+
+S-->RC-F1-->SATE-1-->RC-T-->SATE-2-->RC-F2-->SATE-3-->F
+```
+
+
+## swap-BottomCorners
+Dieser Algorithmus wird verwendet, um die Ecken an der Unterseite untereinander zu tauschen.
+
+```mermaid
+flowchart TB
+
+classDef pink fill:#ff6680,stroke:#ff4463, stroke-width:1.5px
+classDef yellow fill:#f5c400,stroke:#c0a51d, stroke-width:1.5px
+classDef orrange fill:#ffb515,stroke:#cc9010, stroke-width:1.5px
+classDef blue fill:#0090f5,stroke:#0265a9, stroke-width:1.5px
+
+S(Start):::yellow
+F(Finished):::yellow
+RR-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {True}*</a>"\]:::pink
+RR-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateright'>RotateRight {1} {False}*</a>"\]:::pink
+RL-T[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateleft'>RotateLeft {1} {True}*</a>"\]:::pink
+RL-F[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotateleft'>RotateLeft {1} {False}*</a>"\]:::pink
+RT-T1[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-T2[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+RT-T3[\"<a href='https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#rotatetop'>RotateTop {1} {True}*</a>"\]:::pink
+
+S-->RL-F-->RT-T1-->RR-T-->RT-T2-->RL-T-->RT-T3-->RR-F-->F
+```
+
 
 # Algorithmus Teilfunktionen
 
