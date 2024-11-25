@@ -486,12 +486,19 @@ S-->RL-F-->RT-T1-->RR-T-->RT-T2-->RL-T-->RT-T3-->RR-F-->F
 
 
 # Algorithmus Teilfunktionen
+Die Algorithmus Teilfunktionen setzen sich aus einer nicht vorher bestimmbaren Abfolge der Basisalgorithmen zusammen. Sie Sind die einzelnen Abschnitte beim Lösen des Zauberwürfels, wobei jeder Abschnitt eigene Basisalgorithmen mit sich bringt und ein bestimmtes zwischenziel verfolgt. Ab hier kommt im Flussdiagramm eine Vereinfachte darstellung um Einsatz, da hier viele zusätzliche SChritte benötigt werde, ie beim eigentlcihen Lösen des Zauberwürfels nicht erforderlich wären.
+
 
 ## WhiteCrossTiny
+Das Ziel der WhiteCrossTiny Function ist es, ein kleines weißes Kreuz zu erstellen. Damit ist gemeint, dass sowohl der Mittelpunkt einer Fläche, als auch die Kanten dieser Fläche weiß sind.
+
 
 ## WhiteCrossLarge
+Die WhiteCrossLarge Funktion ist eine erweiterung der [WhiteCrossTiny](https://github.com/RedLion8399/EV3_rubiks_cube-solver/wiki/Funktionsweise#whitecrosstiny) Funktion. Es geht darum, Die Mittelpunkte und oberen Kanten der Seitenflächen so zu drehen, dass jewails gleichfarbige Mittelpunkte und Kanten übereinander liegen. 
+
 
 ## TopCorner
+Der TopCorners Algorithmus
 
 ## MidEdges
 
@@ -508,4 +515,4 @@ S-->RL-F-->RT-T1-->RR-T-->RT-T2-->RL-T-->RT-T3-->RR-F-->F
 
 
 \<a href=''></a>\ Ausgabe
-/<a href=''></a>/ Eingabe
+/<a href=''></a>/ Eingabe 
